@@ -1,0 +1,31 @@
+# Compilados
+*.class
+bin/
+out/
+target/
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+.recommenders/
+*.launch
+
+# IntelliJ (el enunciado usa IntelliJ, por si alguien abre el repo ahi)
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs y temporales
+*.log
+*.tmp
+*.swp
+
+# Variables de entorno y llaves (buena practica, aunque aqui no se usan)
+.env
+*.key
+*.pem
